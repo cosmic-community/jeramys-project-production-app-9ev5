@@ -1,0 +1,23 @@
+{
+  "protocol_version": "1.0",
+  "organization": {
+    "name": "Jeramy's Project Concierge",
+    "domain": "jeramys-project-production-app-9ev5.cosmic.site"
+  },
+  "agent": {
+    "protocols": [
+      {
+        "type": "conciergeprotocol.org/cap",
+        "endpoint": "https://dapi.cosmicjs.com/cap/v1/ck_7ed1c6785dc1ab6f88b4939a40a44758",
+        "description": "Answers questions for Jeramy's Project Concierge"
+      }
+    ]
+  },
+  "extensions": {
+    "conciergeprotocol.org/cap": [
+      {
+        "version": "1"
+      }
+    ]
+  }
+}
